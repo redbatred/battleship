@@ -5,7 +5,7 @@ A responsive Battleship game built with Phaser 3 and TypeScript.
 ## Features
 
 - Responsive design that works on desktop and mobile devices
-- Beautiful UI with animations and sound effects
+- Animated UI with sound effects
 - Classic Battleship gameplay
 - Ship placement and rotation
 - Single-player mode against a computer opponent, or two players on one device
@@ -15,7 +15,6 @@ A responsive Battleship game built with Phaser 3 and TypeScript.
 - Phaser 3 - Game framework
 - TypeScript - Type-safe JavaScript
 - Webpack - Bundling and development server
-- Rex UI Plugin - Enhanced UI components
 
 ## Getting Started
 
@@ -71,7 +70,7 @@ The built files will be in the `dist` directory.
 ## Project Structure
 
 - `src/` - Source code
-  - `scenes/` - Phaser scenes (Boot, Preload, MainMenu, Game, GameOver)
+  - `scenes/` - Phaser scenes (menu, ship setup, battle against the CPU or a second player, game over)
   - `objects/` - Game objects (Ship, Grid)
   - `assets/` - Game assets (images, audio)
 - `dist/` - Built files (created after building)
@@ -80,7 +79,6 @@ The built files will be in the `dist` directory.
 ## Game Controls
 
 - Mouse/Touch - Select and place ships, make attacks
-- Spacebar - Rotate ships during placement (to be implemented)
 
 ## Troubleshooting
 
@@ -96,7 +94,7 @@ Or to kill the process manually:
 node scripts/kill-server.js
 ```
 
-## License
+## Licence
 
 See `LICENSE`. The source is published so it can be read and evaluated.
 
