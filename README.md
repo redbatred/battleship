@@ -8,7 +8,7 @@ A responsive Battleship game built with Phaser 3 and TypeScript.
 - Beautiful UI with animations and sound effects
 - Classic Battleship gameplay
 - Ship placement and rotation
-- AI opponent (to be implemented)
+- Single-player mode against a computer opponent, or two players on one device
 
 ## Technologies Used
 
@@ -98,7 +98,7 @@ node scripts/kill-server.js
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+See `LICENSE`. The source is published so it can be read and evaluated.
 
 ## Acknowledgments
 
