@@ -1,3 +1,5 @@
+![Battle against the CPU: the player fleet grid on the left and the enemy grid on the right, with hits and misses marked](docs/media/battle.jpg)
+
 # Battleship Game
 
 A responsive Battleship game built with Phaser 3 and TypeScript.
